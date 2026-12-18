@@ -14,6 +14,7 @@ func _process(_delta: float) -> void:
 
 # Called on killzone area entered
 func _on_body_entered(_body: Node2D) -> void:
+	_body.get_node("CollisionShape2D").queue_free()
 	timer.start()
 
 # Called on timer finish
