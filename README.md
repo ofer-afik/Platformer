@@ -10,3 +10,9 @@ I worked in Godot a while ago and I don't remember anything, and that is why I a
 WASD or arrows to move. Space also works for jumping.
 
 ## Running
+Just in the web!
+
+[This](https://ofer-afik.github.io/Platformer/) is the link.
+
+## After note
+I'm afraid the game is not very polished, but that was never the goal!
