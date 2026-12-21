@@ -1,6 +1,6 @@
 extends Area2D
 
-@onready var gameManager : Node = %GameManager
+@onready var gameManagerPath : NodePath = get_tree().get_root().get_node("Game").get_node("GameManager").get_path()
 
 @onready var area2d : Area2D = $"."
 
@@ -14,5 +14,5 @@ func _process(_delta: float) -> void:
 
 # Called on coin area entered
 func _on_body_entered(_body: Node2D) -> void:
-	gameManager.add_coin()
+	get_node(gameManagerPath).add_coin()
 	queue_free()

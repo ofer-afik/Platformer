@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://cjnh66abymqgx" path="res://assets/sprites/knight.png" id="1_8afob"]
 [ext_resource type="Script" uid="uid://cioahf0bfypmw" path="res://scenes/player/player.gd" id="1_dovo2"]
+[ext_resource type="Script" uid="uid://bejb1bva7okaa" path="res://scenes/player/animated_sprite_2d.gd" id="3_gmlin"]
+[ext_resource type="AudioStream" uid="uid://bm5nas3luomyt" path="res://assets/sounds/footstep.wav" id="4_lvxji"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dovo2"]
 atlas = ExtResource("1_8afob")
@@ -227,11 +229,26 @@ script = ExtResource("1_dovo2")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=726522126]
 position = Vector2(0, -12)
 sprite_frames = SubResource("SpriteFrames_d3d4m")
-animation = &"idle"
+animation = &"running"
 autoplay = "idle"
-frame = 1
-frame_progress = 0.0059651895
+frame = 14
+frame_progress = 0.2668824
+script = ExtResource("3_gmlin")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=802009711]
 position = Vector2(0, -8)
 shape = SubResource("RectangleShape2D_yqjtg")
+
+[node name="JumpBuffer" type="Timer" parent="." unique_id=743664765]
+wait_time = 0.1
+one_shot = true
+
+[node name="CoyoteTime" type="Timer" parent="." unique_id=1829960558]
+wait_time = 0.001
+one_shot = true
+
+[node name="MaxVarJumpHeight" type="Timer" parent="." unique_id=2103886082]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1888029593]
+stream = ExtResource("4_lvxji")
+bus = &"PlayerSFX"

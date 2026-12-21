@@ -1,2 +1,5 @@
 # Platformer
 A Godot game! Made as an exercise, to get back into Godot developing after a long time away.
+
+## What this is
+A 2D platformer made with guidance from [this](https://youtu.be/LOhfqjmasi0?si=YlPokSUT1Z5eZ3Y0) tutorial, though a lot was added by me (though visual arts are the assets they provide).
